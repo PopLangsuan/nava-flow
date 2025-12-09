@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Policy | NAVA FLOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0F172A',
+                        secondary: '#F1F5F9',
+                        accent: '#D4AF37',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* บังคับให้เลื่อนนุ่มนวล */
+        html { scroll-behavior: smooth !important; }
+        
+        /* สั่งให้เปลี่ยนหน้าแบบ Cross-fade (เหมือนแอป) */
+        @view-transition { navigation: auto; }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #D4AF37, #FDE68A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        video { pointer-events: none; }
+    </style>
+</head>
+<body class="bg-primary text-secondary font-sans antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-primary/80 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            
+            <a href="index.html" 
+               onclick="if(location.pathname.endsWith('index.html') || location.pathname === '/' || location.pathname.endsWith('/')) { event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'}); }"
+               class="text-2xl font-serif font-bold text-white tracking-wide hover:text-accent transition-colors">
+                NAVA FLOW
+            </a>
+
+            <a href="index.html" class="text-sm text-gray-300 hover:text-white transition-colors">
+                ← Back to Home
+            </a>
+            
+        </div>
+    </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold text-accent mb-8">Cookie Policy</h1>
+            <p class="text-gray-400 mb-12">Last Updated: October 2025</p>
+
+            <div class="space-y-12 text-gray-300 leading-relaxed">
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">1. What Are Cookies?</h2>
+                    <p>Cookies are small text files that are placed on your computer or mobile device by websites that you visit. They are widely used in order to make websites work, or work more efficiently, as well as to provide information to the owners of the site.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">2. How We Use Cookies</h2>
+                    <p>NAVA FLOW uses cookies to ensure the "Flow" of your experience. We use them to:</p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-400 mt-4">
+                        <li>Authenticate users and prevent fraudulent use of user accounts.</li>
+                        <li>Understand and save your preferences for future visits.</li>
+                        <li>Compile aggregate data about site traffic and site interactions.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">3. Types of Cookies We Use</h2>
+                    <div class="space-y-4">
+                        <div class="bg-white/5 p-6 rounded-lg border border-white/10">
+                            <h3 class="font-bold text-white mb-2">Essential Cookies</h3>
+                            <p class="text-sm">Necessary for the website to function. They enable core functionality such as security, network management, and accessibility.</p>
+                        </div>
+                        <div class="bg-white/5 p-6 rounded-lg border border-white/10">
+                            <h3 class="font-bold text-white mb-2">Analytics Cookies</h3>
+                            <p class="text-sm">Help us understand how visitors interact with our website by collecting and reporting information anonymously.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">4. Managing Cookies</h2>
+                    <p>Most web browsers allow some control of most cookies through the browser settings. To find out more about cookies, including how to see what cookies have been set, visit www.aboutcookies.org or www.allaboutcookies.org.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/10 py-8 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 text-center text-gray-500 text-sm">
+            &copy; 2025 NAVA FLOW. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

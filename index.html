@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="th" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAVA FLOW | สร้างระบบเว็บไซต์อัตโนมัติ & สินทรัพย์ดิจิทัล (เสร็จใน 7 วัน)</title>
+    <meta name="description" content="เปลี่ยนเว็บไซต์ให้เป็นเครื่องจักรผลิตเงิน (Revenue Generator) ด้วยโครงสร้าง Static Web ระดับ AIO ที่ AI รัก พร้อมระบบ Wealth Automation เสร็จสมบูรณ์ใน 7 วัน">
+    
+    <meta property="og:title" content="NAVA FLOW | รับทำเว็บไซต์ High-Performance & Wealth Automation">
+    <meta property="og:description" content="รับประกันงานเสร็จใน 7 วัน หรือใช้ฟรี! สร้าง Digital Asset ที่ทำงานแทนคุณ 24 ชม. ด้วยเทคโนโลยี AIO Static Web">
+    <meta property="og:image" content="template1.jpg">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600&family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'Noto Sans Thai', 'sans-serif'], // เพิ่มฟอนต์ไทย
+                    },
+                    colors: {
+                        primary: '#0F172A',  /* Deep Ocean Blue */
+                        secondary: '#F1F5F9',
+                        accent: '#D4AF37',   /* Champagne Gold */
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px -3px rgba(212, 175, 55, 0.4)',
+                        'glow-hover': '0 0 25px -2px rgba(212, 175, 55, 0.6)'
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Force Smooth Scroll */
+        html { scroll-behavior: smooth !important; }
+
+        @view-transition { navigation: auto; }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #D4AF37, #FDE68A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Video Cursor Fix */
+        video { pointer-events: none; }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "name": "NAVA FLOW",
+          "description": "บริการรับทำเว็บไซต์ High-Performance และระบบ Wealth Automation เสร็จใน 7 วัน",
+          "url": "https://navaflow.github.io",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bangkok",
+            "addressCountry": "TH"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "ทำไมต้องใช้ Static Web แทน WordPress?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Static Web โหลดเร็วกว่า 10 เท่า ปลอดภัยจากการถูกแฮก 100% เพราะไม่มีฐานข้อมูล และโครงสร้าง Code สะอาดช่วยให้ติดอันดับ SEO และ GEO ได้ดีกว่า"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "รับประกันงานเสร็จใน 7 วันจริงไหม?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "จริงครับ NAVA FLOW การันตีส่งมอบงานภายใน 7 วันทำการหลังจากได้รับข้อมูลครบถ้วน หากล่าช้าเรายินดีให้บริการฟรี (ตามเงื่อนไขที่กำหนด)"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "บริการ Wealth Automation คืออะไร?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "คือการเปลี่ยนเว็บไซต์ธรรมดาให้เป็นเครื่องจักรขายของอัตโนมัติ ด้วยการออกแบบ Sale Page ปิดการขาย และเชื่อมต่อระบบเก็บลูกค้า เพื่อให้คุณมีเวลาไปใช้ชีวิตมากขึ้น"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-primary text-secondary font-sans antialiased selection:bg-accent selection:text-primary">
+
+    <header class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-primary/80 border-b border-white/10">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-serif font-bold text-white tracking-wide hover:text-accent transition-colors">
+                        NAVA FLOW
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">บริการของเรา</a>
+                    <a href="#packages" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">แพ็กเกจ</a>
+                    <a href="blog.html" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">บทความ</a>
+                    <a href="#contact" class="bg-accent text-primary px-6 py-2 rounded-full font-bold hover:shadow-glow transition-all duration-300 transform hover:scale-105">
+                        ขอคำปรึกษา
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <a href="#contact" class="text-accent font-bold">ติดต่อเรา</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 w-full h-full z-0">
+            <video autoplay loop muted playsinline poster="bg-poster.jpg" class="absolute inset-0 w-full h-full object-cover transform scale-110" style="filter: hue-rotate(210deg) saturate(1.2);">
+                <source src="bg-flow.webm" type="video/webm">
+                <source src="bg-flow.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="absolute inset-0 bg-primary/80 z-10"></div>
+        
+        <div class="relative z-20 flex flex-col items-center justify-center h-full text-center px-4 pt-20">
+            <p class="text-accent uppercase tracking-[0.2em] text-sm mb-4 animate-fade-in-up font-medium">
+                สำหรับเจ้าของแบรนด์ระดับ High-End เท่านั้น
+            </p>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-white mb-6 tracking-tight animate-fade-in-up leading-tight">
+                เนรมิตอาณาจักรดิจิทัล <br> ให้ลื่นไหล... <span class="gradient-text">ดั่งใจนึก</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10 font-light animate-fade-in-up leading-relaxed" style="animation-delay: 0.2s">
+                ให้เทคโนโลยีทำหน้าที่เป็น <span class="text-white font-medium">"พ่อบ้านไร้เงา" (Invisible Butler)</span> <br class="hidden md:block">
+                คอยดูแลธุรกิจและ<span class="text-accent font-medium">สร้างโอกาสรับทรัพย์</span>แทนคุณ 24 ชม. <br>
+                เพื่อให้คุณใช้ชีวิตดั่ง "นายหญิง" ที่แท้จริง
+            </p>
+            <a href="#packages" class="bg-accent text-primary px-10 py-4 rounded-full text-lg font-bold hover:shadow-glow transition-all duration-300 transform hover:scale-105 animate-fade-in-up border border-white/20" style="animation-delay: 0.4s">
+                เลือกอาวุธคู่กายเศรษฐีนี
+            </a>
+            
+            <p class="mt-8 text-sm text-gray-500 animate-fade-in-up flex items-center justify-center" style="animation-delay: 0.6s">
+                <span class="inline-block w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span> พร้อมส่งมอบระบบใน 7 วัน*
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24 bg-primary" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-white mb-4">ปลดล็อก <span class="text-red-500">พันธนาการ</span> ที่ฉุดรั้งธุรกิจ</h2>
+                <div class="w-24 h-1 bg-accent mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white/5 p-10 rounded-2xl border border-white/5 hover:border-red-500/30 transition-colors group">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-red-900/20 flex items-center justify-center text-red-500 mr-4 group-hover:bg-red-900/40 transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-white">การทำธุรกิจแบบ "แบกโลก"</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start"><span class="text-red-500 mr-2">✗</span> ปวดหัวกับระบบหลังบ้านที่ยุ่งเหยิง ไม่จบไม่สิ้น</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">✗</span> เว็บโหลดช้า เหมือนฮวงจุ้ยร้านไม่ดี ลูกค้าเดินหนี</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">✗</span> ต้องเฝ้าแชทเองจนไม่มีเวลาดูแลตัวเอง</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">✗</span> AI เข้าไม่ถึง เหมือนร้านค้าตั้งอยู่ในมุมอับ</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-white/10 to-primary p-10 rounded-2xl border border-accent/20 shadow-[0_0_30px_rgba(212,175,55,0.1)] relative overflow-hidden group hover:shadow-[0_0_50px_rgba(212,175,55,0.2)] transition-all">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+                    <div class="flex items-center mb-6 relative z-10">
+                        <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent mr-4 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-white">วิถีแห่ง "Empress Flow"</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-300 relative z-10">
+                        <li class="flex items-start"><span class="text-accent mr-2">✓</span> ระบบที่ลื่นไหล (Flow) ไร้รอยต่อ ดั่งใจนึก</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">✓</span> เว็บโหลดไวใน 1 วิ เปรียบเสมือนวาจาสิทธิ์ที่สั่งได้ทันที</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">✓</span> มี "พ่อบ้านไร้เงา" (Automation) ทำงานแทน 24 ชม.</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">✓</span> เป็นที่รักของ AI (Google/ChatGPT) ดึงดูดทรัพย์อัตโนมัติ</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-slate-900/50 relative" id="packages">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-4">เลือก <span class="text-accent">อาวุธคู่กาย</span> ของคุณ</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    ไม่ว่าคุณจะอยู่ในจุดไหนของเส้นทางความสำเร็จ เรามีระบบที่พร้อมจะ "ส่งพลัง" ให้คุณไปได้ไกลกว่าเดิม
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent/50 transition-all duration-500 hover:-translate-y-2 flex flex-col">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="template2.jpg" alt="Money Magnet Sale Page" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors duration-500"></div>
+                        <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">Level 1: จุดประกาย</div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-serif font-bold text-white mb-2">The Money Magnet</h3>
+                        <p class="text-gray-500 text-sm font-medium mb-4 uppercase tracking-wider">แม่เหล็กดึงดูดลูกค้า (Sale Page)</p>
+                        <p class="text-gray-400 mb-6 text-sm flex-1 leading-relaxed">
+                            เปลี่ยนหน้าขายของธรรมดา ให้กลายเป็น "วัตถุมงคลดิจิทัล" ที่ทำงานนำเสนอลูกค้าและปิดการขายแทนคุณตลอด 24 ชั่วโมง
+                        </p>
+                        <ul class="text-gray-500 text-sm mb-8 space-y-2">
+                            <li>✓ 1 หน้าเซลเพจพลังสูง (High Conversion)</li>
+                            <li>✓ โหลดไวที่สุด เพื่อรองรับ Traffic มหาศาล</li>
+                            <li>✓ ออกแบบตามหลักจิตวิทยาปิดการขาย</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center border border-accent text-accent py-3 rounded-lg font-medium hover:bg-accent hover:text-primary transition-all text-sm">
+                            บูชาแม่เหล็กดึงดูดลูกค้า
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border border-accent/30 rounded-2xl overflow-hidden hover:shadow-[0_0_30px_rgba(212,175,55,0.15)] transition-all duration-500 hover:-translate-y-4 relative">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-accent"></div>
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="template1.jpg" alt="Digital Temple Corporate Site" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors duration-500"></div>
+                        <div class="absolute top-4 left-4 bg-accent text-primary px-3 py-1 rounded-full text-xs font-bold shadow-glow">Level 2: สร้างบารมี (Best Seller)</div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-serif font-bold text-white mb-2">The Digital Temple</h3>
+                        <p class="text-accent text-sm font-bold mb-4 uppercase tracking-wider">วิหารทรัพย์ดิจิทัล (Corporate)</p>
+                        <p class="text-gray-400 mb-6 text-sm flex-1 leading-relaxed">
+                            สร้างบ้านที่มั่นคงและสง่างามบนโลกออนไลน์ เพิ่มความน่าเชื่อถือ (Authority) ให้แบรนด์ของคุณดู "แพง" และเป็นอมตะ
+                        </p>
+                        <ul class="text-gray-500 text-sm mb-8 space-y-2">
+                            <li>✓ 5 หน้ามาตรฐาน (เสมือน 5 ห้องท้องพระโรง)</li>
+                            <li>✓ ดีไซน์เสริมภาพลักษณ์ CEO สายเสก</li>
+                            <li>✓ วางโครงสร้างรับทรัพย์ระยะยาว</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center bg-accent text-primary py-3 rounded-lg font-bold hover:shadow-glow transition-all text-sm">
+                            สร้างวิหารทรัพย์
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent/50 transition-all duration-500 hover:-translate-y-2 flex flex-col">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="template3.jpg" alt="Empress System Ecosystem" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors duration-500"></div>
+                        <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">Level 3: ครองบัลลังก์</div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-serif font-bold text-white mb-2">The Empress System</h3>
+                        <p class="text-gray-500 text-sm font-medium mb-4 uppercase tracking-wider">อาณาจักรจักรพรรดินี (Full Scale)</p>
+                        <p class="text-gray-400 mb-6 text-sm flex-1 leading-relaxed">
+                            ระบบนิเวศสมบูรณ์แบบที่ผสานเว็บไซต์เข้ากับ "Twin Soul AI" (แชทบอทอัจฉริยะ) และระบบคอนเทนต์ เพื่อให้คุณคืนเวลาไปใช้ชีวิต
+                        </p>
+                        <ul class="text-gray-500 text-sm mb-8 space-y-2">
+                            <li>✓ เว็บไซต์ + บทความ (Content Engine)</li>
+                            <li>✓ แชทบอท "แฝดจิต" ตอบแทนคุณ 24 ชม.</li>
+                            <li>✓ ระบบ Automation แบบครบวงจร</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center border border-accent text-accent py-3 rounded-lg font-medium hover:bg-accent hover:text-primary transition-all text-sm">
+                            ครองบัลลังก์เดี๋ยวนี้
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-primary border-t border-white/5" id="blog">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-white mb-2">คลังความรู้ <span class="text-accent">& กลยุทธ์</span></h2>
+                    <p class="text-gray-400">เคล็ดลับการสร้างความมั่งคั่งดิจิทัลในยุค AI</p>
+                </div>
+                <a href="blog.html" class="hidden md:block text-accent hover:text-white transition-colors text-sm font-medium tracking-wider">
+                    อ่านบทความทั้งหมด →
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="group cursor-pointer">
+                    <a href="blog.html" class="block h-full flex flex-col"> <div class="h-48 rounded-xl overflow-hidden mb-4 relative">
+                            <img src="template3.jpg" alt="Static vs Wordpress" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">Technology</div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors">ทำไมเว็บ Static ถึงชนะ WordPress ในยุค AI?</h3>
+                        <p class="text-gray-400 text-sm line-clamp-2 mb-4 flex-1">
+                            เจาะลึกโครงสร้างเว็บไซต์ที่ AI รัก และทำไมการย้ายหนีจาก WordPress อาจเป็นการตัดสินใจที่ดีที่สุดของคุณในปีนี้
+                        </p>
+                        <span class="text-accent text-sm font-medium group-hover:underline inline-flex items-center">
+                            อ่านต่อ <span class="ml-1 transition-transform group-hover:translate-x-1"></span>
+                        </span>
+                    </a>
+                </article>
+
+                <article class="group cursor-pointer">
+                    <a href="blog.html" class="block h-full flex flex-col">
+                        <div class="h-48 rounded-xl overflow-hidden mb-4 relative">
+                            <img src="template1.jpg" alt="What is GEO" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">GEO Strategy</div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors">GEO คืออะไร? ทำไมต้องแคร์ถ้าอยากติดอันดับใน ChatGPT</h3>
+                        <p class="text-gray-400 text-sm line-clamp-2 mb-4 flex-1">
+                            Generative Engine Optimization (GEO) คือ SEO ยุคใหม่ เลิกเน้นแค่คีย์เวิร์ด แต่เน้นการเป็น "ผู้เชี่ยวชาญ" ที่ AI เชื่อถือ
+                        </p>
+                        <span class="text-accent text-sm font-medium group-hover:underline inline-flex items-center">
+                            อ่านต่อ <span class="ml-1 transition-transform group-hover:translate-x-1"></span>
+                        </span>
+                    </a>
+                </article>
+
+                <article class="group cursor-pointer">
+                    <a href="blog.html" class="block h-full flex flex-col">
+                        <div class="h-48 rounded-xl overflow-hidden mb-4 relative">
+                            <img src="template2.jpg" alt="Wealth Automation" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">Automation</div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors">วิธีเปลี่ยนเว็บให้เป็นเครื่องจักรผลิตเงิน 24 ชม.</h3>
+                        <p class="text-gray-400 text-sm line-clamp-2 mb-4 flex-1">
+                            เว็บไซต์ไม่ใช่แค่นามบัตรดิจิทัล แต่คือพนักงานขายที่ไม่เคยหลับ เรียนรู้วิธีวางโครงสร้างเพื่อปิดการขายอัตโนมัติ
+                        </p>
+                        <span class="text-accent text-sm font-medium group-hover:underline inline-flex items-center">
+                            อ่านต่อ <span class="ml-1 transition-transform group-hover:translate-x-1"></span>
+                        </span>
+                    </a>
+                </article>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden">
+                <a href="blog.html" class="text-accent hover:text-white transition-colors text-sm font-medium tracking-wider">
+                    อ่านบทความทั้งหมด →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-primary" id="faq">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-center mb-12 text-white">คำถามที่พบบ่อย</h2>
+            
+            <div class="space-y-4">
+                <details class="group bg-white/5 rounded-lg border border-white/5 open:border-accent/30 transition-colors" open>
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-white hover:text-accent transition-colors">
+                        <span>ระบบ Wealth Automation คืออะไร?</span>
+                        <span class="transition-transform duration-200 group-open:rotate-180 text-accent">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-400 leading-relaxed border-t border-white/5 pt-4">
+                        คือกระบวนการเปลี่ยนเว็บไซต์ธรรมดา ให้กลายเป็นระบบขายอัตโนมัติ เราวางโครงสร้างให้รองรับ SEO ยุค AI (GEO) เน้นความเร็วสูงสุด และ Conversion Rate เพื่อให้เว็บดึงดูดลูกค้าและปิดการขายได้เอง โดยที่คุณไม่ต้องเฝ้าหน้าจอ
+                    </div>
+                </details>
+
+                <details class="group bg-white/5 rounded-lg border border-white/5 open:border-accent/30 transition-colors">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-white hover:text-accent transition-colors">
+                        <span>ทำไม Static Web ถึงดีกว่าเว็บทั่วไป?</span>
+                        <span class="transition-transform duration-200 group-open:rotate-180 text-accent">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-400 leading-relaxed border-t border-white/5 pt-4">
+                        Static Web ไม่มีระบบฐานข้อมูลที่ซับซ้อน ทำให้โหลดเร็วกว่าเว็บปกติ 10 เท่า ปลอดภัยจากการโดนแฮก 100% และที่สำคัญ Code ที่สะอาดทำให้ AI (เช่น Google Bard, ChatGPT) อ่านข้อมูลและจัดอันดับได้ง่ายกว่ามาก
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900 border-t border-white/10 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-primary to-slate-900 opacity-50"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-6">
+                        พร้อมให้ระบบ <span class="text-accent">ทำงานแทนคุณ?</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        อย่าเสียเวลาเป็นเดือนๆ กับการทำเว็บที่ไม่ได้ผลลัพธ์ ให้เราสร้าง "สินทรัพย์ดิจิทัล" ที่เป็นมืออาชีพ พร้อมใช้งานใน 7 วัน
+                    </p>
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center text-accent mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">อีเมลติดต่อ</h4>
+                                <p class="text-gray-400">hello@navaflow.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center text-accent mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">ระยะเวลาส่งมอบ</h4>
+                                <p class="text-gray-400">การันตีเสร็จใน 7 วัน หรือใช้ฟรี!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 shadow-2xl">
+                    <form action="https://formsubmit.co/hello@navaflow.com" method="POST">
+    
+                        <input type="hidden" name="_subject" value="ลูกค้าใหม่จาก NAVA FLOW (มีคนสนใจแพ็กเกจ!)">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://navaflow.github.io/index.html">
+
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-gray-400 text-sm mb-2 font-medium">ชื่อของคุณ</label>
+                                <input type="text" name="name" required class="w-full bg-slate-800/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="ชื่อ-นามสกุล">
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 text-sm mb-2 font-medium">อีเมล</label>
+                                <input type="email" name="email" required class="w-full bg-slate-800/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="name@company.com">
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 text-sm mb-2 font-medium">เบอร์โทรศัพท์</label>
+                                <input type="tel" name="phone" required class="w-full bg-slate-800/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="08x-xxx-xxxx">
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 text-sm mb-2 font-medium">เลือกแพ็กเกจที่สนใจ</label>
+                                <select name="package" class="w-full bg-slate-800/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors">
+                                    <option value="Conversion Solo">The Conversion Solo (Sale Page)</option>
+                                    <option value="Corporate Suite">The Corporate Suite (เว็บองค์กร)</option>
+                                    <option value="Authority Hub">The Authority Hub (เว็บองค์กร + บทความ)</option>
+                                    <option value="Consultation">ยังไม่แน่ใจ ขอคำปรึกษาก่อน</option>
+                                </select>
+                            </div>
+        
+                            <button type="submit" class="w-full bg-accent text-primary font-bold py-4 rounded-lg hover:bg-yellow-500 transition-colors shadow-lg mt-4 text-lg">
+                                ขอคำปรึกษาฟรี
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-3xl font-serif font-bold text-white mb-6 block">NAVA FLOW</a>
+                    <p class="text-gray-400 max-w-sm mb-6 leading-relaxed">
+                        บริการรับทำเว็บไซต์ High-Performance & Wealth Automation 
+                        เปลี่ยนธุรกิจของคุณให้เป็นสินทรัพย์ดิจิทัลที่ทำงาน 24 ชั่วโมง
+                    </p>
+                    <div class="inline-block p-2 bg-white rounded-lg">
+                        <div class="w-32 h-10 bg-gray-100 flex items-center justify-center text-[10px] text-gray-400 border border-gray-200 uppercase tracking-wider font-bold">
+                            DBD Registered
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">จดทะเบียนพาณิชย์ถูกต้อง</p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-serif">เมนูลัด</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#services" class="hover:text-accent transition-colors">บริการของเรา</a></li>
+                        <li><a href="#packages" class="hover:text-accent transition-colors">แพ็กเกจราคา</a></li>
+                        <li><a href="#blog" class="hover:text-accent transition-colors">บทความ</a></li>
+                        <li><a href="#contact" class="hover:text-accent transition-colors">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-serif">เอกสารกฎหมาย</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="privacy.html" class="hover:text-accent transition-colors">นโยบายความเป็นส่วนตัว</a></li>
+                        <li><a href="terms.html" class="hover:text-accent transition-colors">ข้อกำหนดการใช้งาน</a></li>
+                        <li><a href="cookie-policy.html" class="hover:text-accent transition-colors">นโยบายคุกกี้</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-sm text-center md:text-left">
+                    &copy; 2025 NAVA FLOW. สงวนลิขสิทธิ์.
+                </p>
+                <p class="text-gray-700 text-xs mt-2 md:mt-0 font-medium">
+                    Crafted with Flow by NAVA
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-50 p-6 bg-slate-900/95 backdrop-blur-md border-t border-white/10 transform transition-transform duration-700 translate-y-full">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-gray-300 text-sm md:text-base">
+                <p>เราใช้คุกกี้เพื่อมอบประสบการณ์การใช้งานเว็บไซต์ที่ดีที่สุดและระบบ Wealth Automation ที่ลื่นไหล <a href="privacy.html" class="text-accent hover:underline">อ่านนโยบาย</a></p>
+            </div>
+            <div class="flex gap-4">
+                <button onclick="document.getElementById('cookie-banner').classList.add('translate-y-full')" class="text-gray-400 hover:text-white text-sm font-medium px-4 py-2 transition-colors">
+                    ปฏิเสธ
+                </button>
+                <button onclick="document.getElementById('cookie-banner').classList.add('translate-y-full')" class="bg-accent text-primary font-bold text-sm px-6 py-2 rounded hover:shadow-glow transition-all">
+                    ยอมรับ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Show Cookie Banner after 1 second
+        setTimeout(() => {
+            document.getElementById('cookie-banner').classList.remove('translate-y-full');
+        }, 1000);
+    </script>
+</body>
+</html>

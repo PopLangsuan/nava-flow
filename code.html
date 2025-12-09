@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Static Web &amp; AI Agency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#25aff4",
+              "background-light": "#f5f7f8",
+              "background-dark": "#0f172a",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .glow-button {
+        box-shadow: 0 0 5px #25aff4, 0 0 15px #25aff4, 0 0 25px #25aff4;
+      }
+      .glow-button:hover {
+        box-shadow: 0 0 10px #25aff4, 0 0 25px #25aff4, 0 0 40px #25aff4;
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-5 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path></svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Static Web &amp; AI Agency</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Showcase</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">FAQ</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all glow-button">
+<span class="truncate">Get Started</span>
+</button>
+</div>
+</header>
+<!-- HeroSection -->
+<main class="flex flex-col gap-16 md:gap-24 py-16 md:py-24">
+<div class="@container px-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 items-center justify-center p-4 rounded-xl" data-alt="Abstract cyan and purple mesh gradient background" style='background-image: linear-gradient(rgba(15, 23, 42, 0.8) 0%, rgba(15, 23, 42, 0.95) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1gKky2DsyHmlFifFJL4OQpY-lehx74sHQCfx59cnrGGYlVlo9If41JblY3XtvkPQZ3gHHzbhkVCO6-CtJdSptz5rFdfAU_tlhvgMRKvag6YYJd47gFIq4iiplQymjeqm6ZWoIaIKAXqUj40cqirjo6oUt-EK0lUn5IPMLxjlo34d2lcA2EoR5Hj0HiYka7EZeC5worsLIGuOghLAdNlEuWJQsI_Dzz4gJ1dGfJqUBVvEaJPwTENYEuwoCcz5EDwkroZT9PsVTMy2b");'>
+<div class="flex flex-col gap-4 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        The Future is Static
+                                    </h1>
+<h2 class="text-gray-300 text-sm font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal max-w-xl">
+                                        Blazing fast, ultra-secure websites powered by intelligent automation. We build the next generation of web experiences.
+                                    </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90 transition-all glow-button">
+<span class="truncate">View Our Work</span>
+</button>
+</div>
+</div>
+<!-- Comparison Section -->
+<section class="flex flex-col gap-6 px-4">
+<div class="text-center">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] md:text-3xl">The Old Way vs. The New Way</h2>
+<p class="text-gray-400 text-base font-normal leading-normal pt-1">
+                                    From slow, vulnerable, and complex systems to instant, secure, and efficient solutions.
+                                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-4">
+<div class="flex flex-col gap-4 p-6 border border-white/10 rounded-xl bg-white/5 backdrop-blur-sm opacity-60">
+<h3 class="text-lg font-bold text-red-400">The Old Way</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-black/20">
+<span class="material-symbols-outlined text-red-400">hourglass_empty</span>
+<p class="text-sm text-gray-400">Slow &amp; Laggy Performance</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-black/20">
+<span class="material-symbols-outlined text-red-400">gpp_bad</span>
+<p class="text-sm text-gray-400">Vulnerable to Attacks</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-black/20">
+<span class="material-symbols-outlined text-red-400">layers</span>
+<p class="text-sm text-gray-400">Complex &amp; Bloated Codebase</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-6 border border-primary/50 rounded-xl bg-primary/10 backdrop-blur-sm">
+<h3 class="text-lg font-bold text-primary">The New Way</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-black/20">
+<span class="material-symbols-outlined text-primary">rocket_launch</span>
+<p class="text-sm text-white">Instant, Global Speeds</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-black/20">
+<span class="material-symbols-outlined text-primary">shield</span>
+<p class="text-sm text-white">Ironclad Security</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-black/20">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<p class="text-sm text-white">Efficient &amp; AI-Optimized</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Template Showcase Section -->
+<section class="flex flex-col gap-6 px-4">
+<div class="text-center">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] md:text-3xl">Explore Our Templates</h2>
+<p class="text-gray-400 text-base font-normal leading-normal pt-1">
+                                    Clean, high-performance designs built for performance and conversion.
+                                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4">
+<div class="group flex flex-col rounded-xl overflow-hidden border border-white/10 hover:border-primary/50 transition-all">
+<img class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Clean screenshot of a modern SaaS landing page template" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVhMj2gkdShTvJZVLxI436FbGWa8QR9nJl6iNBDx4vIOLa-I1CmzV4lqpQW_r2qUqm4tThBhnBkzGeWP3sD8YXWhwJttLHgqpTR4aHdda7TUTBLcMCu9T5Tb_psYDvyoWYvwDireRqIPa8YvpEvi9CTy-4eH-IK6tpeanQIALlFXrO6BJPJpNf2YgMeFFpacQzhPXobP7ln3fcbfNre9qpELAE4GZkB3Hwsj4m6wVTfmGK66Hb0TVUHZZYPtcW3gS-SW1pt5VNneU2"/>
+<div class="p-4 bg-white/5">
+<h3 class="font-bold text-white">SaaS Landing</h3>
+</div>
+</div>
+<div class="group flex flex-col rounded-xl overflow-hidden border border-white/10 hover:border-primary/50 transition-all">
+<img class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Professional screenshot of an e-commerce website template" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjkv_7bYTaKl115cwxDCS-T9ZOe_f89xmRpzq1ZRdRc7E0VEjG11UITK3dBL7sxAam9uIC85NUQOF_ycbpFd7A_MZ5HcTXbSNpyUIIQLIGXrLaZ-kjz6Mrx0rnK5VfCAAzbQavkXZZpUwe4g1diLb1WWATtS7n9jHVtFJqq0YrpFPmMfgDoWVgvgWhDSnpQZ61REcf7rgyGgKtcPKkl-FmsRNU4G_gxhGS2BBes3k4-R7D64-i_D4_oj099KnFPF3D5zY0uWHCMIJm"/>
+<div class="p-4 bg-white/5">
+<h3 class="font-bold text-white">E-commerce Pro</h3>
+</div>
+</div>
+<div class="group flex flex-col rounded-xl overflow-hidden border border-white/10 hover:border-primary/50 transition-all">
+<img class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist screenshot of a portfolio website template" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZwyIbzwdWh6EkzkBbqhF0iVAegT15x9XrZ-hGsR86p19Xlc3wsatAq4809Oh7JrCtDrKnhOXiLcISpSer9UhCyEC71JZ2uby7T3_zSynAxtKQpQo9sjEDJOap3tr2xuGhTE6CUhfU3HR-CTdbF66zDgcFCdnIwSJh8DZWzktxcS6xQsGc-ELdBBCsEHB_Yyh_dZBfHIgXXYbMjMivikysXqiB2Ouc7jwx_IT_zLaY7A5KYu5YYRIeKMc5XG1N5aF-wwAop7nmvxsd"/>
+<div class="p-4 bg-white/5">
+<h3 class="font-bold text-white">Portfolio X</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="flex flex-col gap-6 px-4">
+<div class="text-center">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] md:text-3xl">Frequently Asked Questions</h2>
+</div>
+<div class="flex flex-col gap-2 max-w-2xl mx-auto w-full mt-4">
+<details class="group rounded-lg bg-white/5 p-4" open="">
+<summary class="flex cursor-pointer items-center justify-between">
+<h3 class="font-semibold text-white">What is a static site?</h3>
+<span class="material-symbols-outlined text-white transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-gray-400 text-sm leading-relaxed">
+                                        A static site is a website that is delivered to the user exactly as it's stored. It consists of pre-built files (HTML, CSS, JavaScript) which makes it incredibly fast, secure, and reliable compared to traditional dynamic websites.
+                                    </p>
+</details>
+<details class="group rounded-lg bg-white/5 p-4">
+<summary class="flex cursor-pointer items-center justify-between">
+<h3 class="font-semibold text-white">How does AI improve my website?</h3>
+<span class="material-symbols-outlined text-white transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-gray-400 text-sm leading-relaxed">
+                                       We leverage AI for intelligent content optimization, automated image compression, and predictive analytics to enhance user experience and performance. AI helps ensure your website is not only fast but also smart.
+                                    </p>
+</details>
+<details class="group rounded-lg bg-white/5 p-4">
+<summary class="flex cursor-pointer items-center justify-between">
+<h3 class="font-semibold text-white">What is the development process?</h3>
+<span class="material-symbols-outlined text-white transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-gray-400 text-sm leading-relaxed">
+                                        Our process is streamlined for efficiency. We start with a discovery phase to understand your needs, move to design and development with rapid prototyping, and finish with deployment and optimization. It's a transparent and collaborative journey.
+                                    </p>
+</details>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="mt-16 border-t border-white/10 py-8 px-4">
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-sm text-gray-400">© 2024 Static Web &amp; AI Agency. All rights reserved.</p>
+<div class="flex items-center gap-4">
+<a class="text-sm text-gray-400 hover:text-primary" href="#">Contact</a>
+<a class="text-sm text-gray-400 hover:text-primary" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

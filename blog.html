@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คลังความรู้ & กลยุทธ์ (Wealth Insights) | NAVA FLOW</title>
+    <meta name="description" content="รวมบทความกลยุทธ์การสร้างเว็บไซต์ High-Performance และระบบ Wealth Automation เพื่อธุรกิจยุค AI">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600&family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'Noto Sans Thai', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0F172A',
+                        secondary: '#F1F5F9',
+                        accent: '#D4AF37',
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px -3px rgba(212, 175, 55, 0.4)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* เวทมนตร์: เปลี่ยนหน้าลื่นไหล */
+        @view-transition { navigation: auto; }
+        
+        html { scroll-behavior: smooth !important; }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #D4AF37, #FDE68A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-primary text-secondary font-sans antialiased selection:bg-accent selection:text-primary">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-primary/80 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" 
+                   onclick="if(location.pathname.endsWith('index.html') || location.pathname === '/' || location.pathname.endsWith('/')) { event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'}); }"
+                   class="text-2xl font-serif font-bold text-white tracking-wide hover:text-accent transition-colors">
+                    NAVA FLOW
+                </a>
+                
+                <a href="index.html" class="text-sm text-gray-300 hover:text-white transition-colors flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    กลับหน้าหลัก
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-40 pb-20 px-4 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-[120px] -mr-20 -mt-20 z-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-white mb-6">
+                Wealth <span class="gradient-text">Insights</span>
+            </h1>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto font-light leading-relaxed">
+                เจาะลึกกลยุทธ์การสร้างสินทรัพย์ดิจิทัล เทคนิค SEO ยุคใหม่ และการเปลี่ยนเทคโนโลยีให้เป็นเครื่องมือผลิตเงิน
+            </p>
+        </div>
+    </header>
+
+    <main class="pb-32 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-16">
+                <button class="px-6 py-2 rounded-full bg-accent text-primary font-bold text-sm">ทั้งหมด</button>
+                <button class="px-6 py-2 rounded-full border border-white/10 text-gray-400 hover:border-accent hover:text-accent transition-colors text-sm">Technology</button>
+                <button class="px-6 py-2 rounded-full border border-white/10 text-gray-400 hover:border-accent hover:text-accent transition-colors text-sm">Strategy</button>
+                <button class="px-6 py-2 rounded-full border border-white/10 text-gray-400 hover:border-accent hover:text-accent transition-colors text-sm">Automation</button>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <article class="group bg-white/5 border border-white/5 rounded-2xl overflow-hidden hover:border-accent/30 transition-all duration-300 hover:-translate-y-1">
+                    <a href="#" class="block"> <div class="h-56 overflow-hidden relative">
+                            <img src="template3.jpg" alt="Static vs Wordpress" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">Technology</div>
+                        </div>
+                        <div class="p-8">
+                            <div class="text-xs text-gray-500 mb-3">10 Oct 2025 • 5 min read</div>
+                            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-accent transition-colors leading-tight">ทำไมเว็บ Static ถึงชนะ WordPress ในยุค AI?</h3>
+                            <p class="text-gray-400 text-sm line-clamp-3 mb-6 leading-relaxed">
+                                เจาะลึกโครงสร้างเว็บไซต์ที่ AI รัก และทำไมการย้ายหนีจาก WordPress อาจเป็นการตัดสินใจที่ดีที่สุดของคุณในปีนี้ พร้อมเปรียบเทียบความเร็วและความปลอดภัย
+                            </p>
+                            <span class="inline-flex items-center text-accent text-sm font-bold uppercase tracking-wider group-hover:gap-2 transition-all">
+                                อ่านบทความเต็ม <span class="ml-2">→</span>
+                            </span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="group bg-white/5 border border-white/5 rounded-2xl overflow-hidden hover:border-accent/30 transition-all duration-300 hover:-translate-y-1">
+                    <a href="#" class="block">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="template1.jpg" alt="What is GEO" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">GEO Strategy</div>
+                        </div>
+                        <div class="p-8">
+                            <div class="text-xs text-gray-500 mb-3">12 Oct 2025 • 7 min read</div>
+                            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-accent transition-colors leading-tight">GEO คืออะไร? ทำไมต้องแคร์ถ้าอยากติดอันดับใน ChatGPT</h3>
+                            <p class="text-gray-400 text-sm line-clamp-3 mb-6 leading-relaxed">
+                                Generative Engine Optimization (GEO) คือ SEO ยุคใหม่ เลิกเน้นแค่คีย์เวิร์ด แต่เน้นการเป็น "ผู้เชี่ยวชาญ" ที่ AI เชื่อถือ เรียนรู้วิธีปรับเว็บให้ Google Bard และ ChatGPT มองเห็น
+                            </p>
+                            <span class="inline-flex items-center text-accent text-sm font-bold uppercase tracking-wider group-hover:gap-2 transition-all">
+                                อ่านบทความเต็ม <span class="ml-2">→</span>
+                            </span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="group bg-white/5 border border-white/5 rounded-2xl overflow-hidden hover:border-accent/30 transition-all duration-300 hover:-translate-y-1">
+                    <a href="#" class="block">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="template2.jpg" alt="Wealth Automation" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs text-accent font-medium border border-accent/20">Automation</div>
+                        </div>
+                        <div class="p-8">
+                            <div class="text-xs text-gray-500 mb-3">15 Oct 2025 • 4 min read</div>
+                            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-accent transition-colors leading-tight">วิธีเปลี่ยนเว็บให้เป็นเครื่องจักรผลิตเงิน 24 ชม.</h3>
+                            <p class="text-gray-400 text-sm line-clamp-3 mb-6 leading-relaxed">
+                                เว็บไซต์ไม่ใช่แค่นามบัตรดิจิทัล แต่คือพนักงานขายที่ไม่เคยหลับ เรียนรู้วิธีวางโครงสร้าง Sale Page และระบบเก็บ Leads เพื่อปิดการขายอัตโนมัติ
+                            </p>
+                            <span class="inline-flex items-center text-accent text-sm font-bold uppercase tracking-wider group-hover:gap-2 transition-all">
+                                อ่านบทความเต็ม <span class="ml-2">→</span>
+                            </span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center md:text-left flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <a href="index.html" class="text-2xl font-serif font-bold text-white block">NAVA FLOW</a>
+                    <p class="text-xs text-gray-500 mt-2">Crafted with Flow by NAVA</p>
+                </div>
+                <div class="text-gray-500 text-sm">
+                    &copy; 2025 NAVA FLOW. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

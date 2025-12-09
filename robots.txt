@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://github.com/PopLangsuan/nava-flow.io/sitemap.xml

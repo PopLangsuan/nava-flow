@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | NAVA FLOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0F172A',
+                        secondary: '#F1F5F9',
+                        accent: '#D4AF37',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* บังคับให้เลื่อนนุ่มนวล */
+        html { scroll-behavior: smooth !important; }
+        
+        /* สั่งให้เปลี่ยนหน้าแบบ Cross-fade (เหมือนแอป) */
+        @view-transition { navigation: auto; }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #D4AF37, #FDE68A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        video { pointer-events: none; }
+    </style>
+</head>
+<body class="bg-primary text-secondary font-sans antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-primary/80 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            
+            <a href="index.html" 
+               onclick="if(location.pathname.endsWith('index.html') || location.pathname === '/' || location.pathname.endsWith('/')) { event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'}); }"
+               class="text-2xl font-serif font-bold text-white tracking-wide hover:text-accent transition-colors">
+                NAVA FLOW
+            </a>
+
+            <a href="index.html" class="text-sm text-gray-300 hover:text-white transition-colors">
+                ← Back to Home
+            </a>
+            
+        </div>
+    </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold text-accent mb-8">Terms of Service</h1>
+            <p class="text-gray-400 mb-12">Last Updated: October 2025</p>
+
+            <div class="space-y-12 text-gray-300 leading-relaxed">
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">1. Acceptance of Terms</h2>
+                    <p>By accessing and using the NAVA FLOW website and our Wealth Automation services, you accept and agree to be bound by the terms and provision of this agreement.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">2. Service Description</h2>
+                    <p>NAVA FLOW provides "Done-For-You" static website architecture and automation setup services. We guarantee a 7-day turnaround time for standard packages, provided that all required client data is submitted on time.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">3. The 7-Day Guarantee</h2>
+                    <p>Our "7-Day or Free" guarantee applies only when the client has provided all necessary assets (logos, text, images) within the specified timeframe. Delays caused by client revisions or missing information will void this guarantee.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">4. Payments & Refunds</h2>
+                    <p>Services are billed as agreed upon in the consultation. A deposit is required to commence work. Due to the nature of digital services, refunds are only issued if we fail to deliver the agreed-upon scope.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">5. Intellectual Property</h2>
+                    <p>Upon full payment, the client owns the rights to the website content and design. NAVA FLOW retains the rights to the underlying reusable code architecture and templates.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-serif font-bold text-white mb-4">6. Contact Us</h2>
+                    <p>For any questions regarding these terms, please contact us at: <a href="mailto:hello@navaflow.com" class="text-accent hover:underline">hello@navaflow.com</a></p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/10 py-8 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 text-center text-gray-500 text-sm">
+            &copy; 2025 NAVA FLOW. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
